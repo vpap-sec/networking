@@ -1,0 +1,25 @@
+# Secrets: never commit
+.env
+*.key
+*.pem
+*.p12
+secrets/
+**/vault_pass*
+inventory/*_real*
+
+# Packet captures: big, and can contain sensitive data
+*.pcap
+*.pcapng
+
+# Python (Netmiko / NAPALM / MCP server)
+.venv/
+__pycache__/
+*.pyc
+
+# Ansible
+*.retry
+
+# Lab tools / OS clutter
+*.gns3.backup
+.DS_Store
+Thumbs.db
