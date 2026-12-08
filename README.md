@@ -17,6 +17,7 @@ Capstone: designed and implemented a business environment in Azure Cloud with in
 
 | Folder | Contents |
 |---|---|
+| [homelab](homelab/) |  Build guide, writeups 
 | [labs](labs/) | CCNA and beyond: topology, configs, what broke and how I fixed it |
 | [clinic_project](clinic_project/) | Network design for a fictional regional health center, built out over the year |
 | [ai_ops](ai_ops/) | Using AI agents (MCP) to operate the lab, and a log of what they got wrong |
