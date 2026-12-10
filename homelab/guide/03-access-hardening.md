@@ -32,4 +32,4 @@
 ## Notes
 - Some host-level tasks still need root@pam. Use root only for those.
 - Users in the pam realm need a matching Linux account. See
-  [writeup](../writeups/2026-12-pam-realm-user.md).
+  [writeup](../writeups/12-2026-pam-realm-user.md).
