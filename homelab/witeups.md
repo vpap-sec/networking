@@ -4,6 +4,8 @@
 After installing Proxmox VE 9.3 on the M920q, the first "Update package database"
 task failed with: `command 'apt-get update' failed: exit code 100`.
 
+Task log: TASK ERROR: command 'apt-get update' failed: exit code 100
+
 ## Cause
 A fresh install points to the enterprise repositories, which need a subscription.
 apt was denied access to them, so the whole update failed.
