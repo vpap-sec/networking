@@ -26,7 +26,7 @@
 | 192.168.1.200 | pve | ThinkCentre M920q | Proxmox VE host | Live |
 | 192.168.1.201 | - | Espressif device | Home IoT, static on device | Not homelab, do not use |
 | 192.168.1.202 | - | Espressif device | Home IoT, static on device | Not homelab, do not use |
-| 192.168.1.220 | syslog | LXC 100 on pve | Syslog collector | Planned, verified free |
+| 192.168.1.220 | syslog | LXC 100 on pve | Syslog collector | Live |
 | 192.168.1.221 | sw-core-01 | Cisco switch | Switch management | Planned, verified free |
 | 192.168.1.222 | pi | Raspberry Pi 4 | DNS, console server | Planned, verified free |
 
@@ -64,5 +64,6 @@ Rule: **the VLAN ID is the third octet**. VLAN 20 → 10.0.20.0/24.
 
 | Date | Change |
 |---|---|
-| 2026-12-08 | pve set to 192.168.1.200 |
-| 2026-12-13 | Scanned network: .201 and .202 in use by home IoT (static). Homelab block moved to .220 - .239. .220 - .222 verified free |
+| 08-12-2026 | pve set to 192.168.1.200 |
+| 13-12-2026 | Scanned network: .201 and .202 in use by home IoT (static). Homelab block moved to .220 - .239. .220 - .222 verified free |
+| 13-12-2026 | syslog LXC live on .220
